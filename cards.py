@@ -19,6 +19,8 @@ class Card:
         self.value = value
 
     def __str__(self):
+        if self.color == self.value:          # "Wild", not "Wild Wild"
+            return self.value
         return f"{self.color} {self.value}"
 
     def is_wild(self):
