@@ -1,6 +1,6 @@
 # PROMPTS.md
 
-The prompts I gave the AI assistant (Claude) while working on my UNO game in Python. Each prompt is copied exactly as I wrote it, followed by a short note on what changed.
+The prompts I gave AI assistants while working on my UNO game in Python. The first version of the game was made with ChatGPT (see "Earlier prompts" at the end), and everything after that was made with Claude. Each prompt is followed by a short note on what changed.
 
 ## AI used
 
@@ -9,8 +9,7 @@ The prompts I gave the AI assistant (Claude) while working on my UNO game in Pyt
 | **AI assistant** | Claude, made by Anthropic |
 | **Model** | Claude Opus 5.5 (`claude-opus-5-5`) |
 | **Where** | Claude app (claude.ai) |
-
-> **Note:** This file covers the prompts from this chat only. If the first version of the game (`cards.py`, `game.py`, `gui.py`, `main.py`) was made in another chat, add those prompts to the "Earlier prompts" section at the end.
+| **First version** | ChatGPT, made by OpenAI |
 
 ---
 
@@ -399,4 +398,22 @@ do Tutorial mode / interactive tutorial
 
 ## Earlier prompts
 
-<!-- Paste here the prompts used to create the first version of the game, if they were in another chat. -->
+The first version of the game (`cards.py`, `game.py`, `gui.py`, `main.py`) was made with **ChatGPT**, before the Claude prompts above.
+
+### A. Make the UNO game
+
+**Prompt:** I asked ChatGPT to make an UNO game in Python.
+
+**Result:** ChatGPT made the first version of the game, but it got the number of players wrong.
+
+### B. Fix the number of players
+
+**Prompt:** I told ChatGPT to make the game for 2 to 4 players.
+
+**Result:** The game was changed to allow 2 to 4 players.
+
+### C. Make the GUI
+
+**Prompt:** I asked ChatGPT to make a GUI for the game using pygame.
+
+**Result:** ChatGPT made `gui.py`, the game window built with pygame. This is the version I then gave to Claude in prompt 1.
